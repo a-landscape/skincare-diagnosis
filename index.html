@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>敏感肌スキンケア診断｜今の肌に合うケアタイプをチェック</title>
+  <meta
+    name="description"
+    content="30代の敏感肌さん向けに、今の肌状態に合うスキンケアタイプを診断。乾燥・赤み・毛穴・くすみ・ケア迷子など、あなたに合うケアの方向性がわかります。"
+  />
+
+  <!-- OGP設定：og:imageはあとから実画像URLに差し替えてください -->
+  <meta property="og:title" content="敏感肌スキンケア診断" />
+  <meta
+    property="og:description"
+    content="30代の敏感肌さん向け。今の肌に合うスキンケアタイプを簡単診断。"
+  />
+  <meta property="og:image" content="https://example.com/ogp-skincare.jpg" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="app">
+    <!-- スタート画面 -->
+    <section id="startScreen" class="screen screen-active">
+      <div class="hero-card">
+        <p class="eyebrow">30代敏感肌さん向け</p>
+        <h1>敏感肌<br class="sp-only" />スキンケア診断</h1>
+        <p class="lead">
+          今の肌状態から、あなたに合うケアの方向性をチェック。
+          乾燥・赤み・毛穴・くすみ・ケア迷子をやさしく整理します。
+        </p>
+
+        <div class="time-box">
+          <span>所要時間</span>
+          <strong>約1分</strong>
+        </div>
+
+        <button id="startButton" class="primary-button">
+          診断をはじめる
+        </button>
+      </div>
+    </section>
+
+    <!-- 質問画面 -->
+    <section id="questionScreen" class="screen">
+      <div class="question-card">
+        <div class="progress-area">
+          <div class="progress-text">
+            <span id="progressCount">1 / 9問</span>
+          </div>
+          <div class="progress-bar">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+        </div>
+
+        <p id="questionNumber" class="question-number">Question 01</p>
+        <h2 id="questionText" class="question-text"></h2>
+
+        <div id="choices" class="choices"></div>
+
+        <button id="backButton" class="back-button">
+          前の質問に戻る
+        </button>
+      </div>
+    </section>
+
+    <!-- 結果画面 -->
+    <section id="resultScreen" class="screen">
+      <div class="result-card">
+        <p class="result-label">診断結果</p>
+
+        <!-- ① タイプ名 -->
+        <h2 id="resultTitle" class="result-title"></h2>
+
+        <!-- ② このタイプの特徴 -->
+        <p id="resultDescription" class="result-description"></p>
+
+        <!-- ③ CTAボタン1つ目：結果上部 -->
+        <a id="resultCtaTop" class="primary-button result-cta" href="#" target="_blank" rel="noopener">
+          無料肌相談LINEに登録する
+        </a>
+
+        <!-- ④ おすすめ理由 -->
+        <section class="result-section">
+          <h3>おすすめ理由</h3>
+          <p id="resultReason"></p>
+        </section>
+
+        <!-- ⑤ 向いている人 -->
+        <section class="result-section">
+          <h3>向いている人</h3>
+          <ul id="resultFitList"></ul>
+        </section>
+
+        <!-- ⑥ 今すぐ行動するメリット -->
+        <section class="result-section">
+          <h3>今すぐ行動するメリット</h3>
+          <p id="resultBenefit"></p>
+        </section>
+
+        <!-- ⑦ 迷っている人への一言 -->
+        <section class="result-section">
+          <h3>迷っている人への一言</h3>
+          <p id="resultMessage"></p>
+        </section>
+
+        <!-- ⑧ 次に取るべき行動 -->
+        <section class="result-section">
+          <h3>次に取るべき行動</h3>
+          <p id="resultNextAction"></p>
+        </section>
+
+        <!-- ⑨ CTAボタン2つ目：結果下部 -->
+        <a id="resultCtaBottom" class="primary-button result-cta" href="#" target="_blank" rel="noopener">
+          無料肌相談LINEに登録する
+        </a>
+
+        <!-- ⑩ X Twitterシェアボタン -->
+        <a id="shareButton" class="share-button" href="#" target="_blank" rel="noopener">
+          Xで結果をシェアする
+        </a>
+
+        <button id="restartButton" class="restart-button">
+          もう一度診断する
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
